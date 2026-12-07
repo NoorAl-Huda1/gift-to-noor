@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#160d18">
+<title>الى ننوشتي ❤</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--bg:#160d18;--panel:#241526;--pink:#f3a6c4;--soft:#f8dce8;--muted:#c8afbd}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#51253f 0%,var(--bg) 58%);color:#fff;font-family:'Cairo',Tahoma,sans-serif;overflow-x:hidden}
+main{width:min(760px,92%);margin:auto;padding:0 0 70px}
+.hero{text-align:center;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 20px 44px}
+.messages{padding-top:12px}
+.messages:not(.hidden) .card{animation:riseIn .65s ease both}
+.messages:not(.hidden) .card:nth-child(2){animation-delay:.12s}
+.messages:not(.hidden) .card:nth-child(3){animation-delay:.24s}
+.messages:not(.hidden) .card:nth-child(4){animation-delay:.36s}
+.eyebrow{color:var(--pink);letter-spacing:2px;font-size:13px}
+.heart{font-size:38px;display:inline-block;animation:pulse 1.8s infinite}
+h1{font-size:clamp(32px,7vw,54px);line-height:1.35;margin:14px 0;color:var(--soft)}
+.sub{color:var(--muted);font-size:16px;line-height:2}
+.card{background:linear-gradient(145deg,rgba(96,48,87,.92),rgba(35,21,56,.95));border:1px solid #70415e;border-radius:24px;padding:clamp(22px,5vw,38px);margin:18px 0;box-shadow:0 18px 55px #0003}
+.card h2{color:var(--pink);font-size:23px;margin:0 0 14px}
+.card p{color:#f4e8ef;line-height:2.15;margin:10px 0}
+.btn{border:1px solid #e9a0bd;background:#e9a0bd;color:#271522;padding:13px 25px;border-radius:999px;font:700 15px 'Cairo',sans-serif;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.ghost{background:transparent;color:var(--soft);margin:5px}
+.hidden{display:none}
+.apology-list{display:grid;gap:10px;margin-top:15px}
+.apology-list div{padding:13px 16px;border-radius:15px;background:#ffffff0a;color:#f5e4ed;line-height:1.9}
+.closing{text-align:center}
+.closing p{font-size:18px}
+.signature{color:var(--pink);font-weight:700;font-size:19px;margin-top:25px}
+.tiny{color:#bda6b4;font-size:12px;text-align:center;margin-top:28px}
+.spark{position:fixed;pointer-events:none;color:#f5a9c7;opacity:.16;animation:float 9s linear infinite;z-index:1}
+@keyframes pulse{50%{transform:scale(1.13)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+@media(max-width:480px){main{padding-top:25px}.hero{padding-top:30px}.card{border-radius:19px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="eyebrow">رسالة من القلب الك وحدك</div>
+<div class="heart">♡</div>
+<h1>الى ننوشتيييي</h1>
+<p class="sub">في كلام يمكن ما عرفت احكيه بالطريقة الصح<br>فعملتلك هالمساحة عشان اوصلك اياه بهدوء</p>
+<button class="btn" id="openLetter" onclick="openMessages()">افتحي رسالتك ❤</button>
+</section>
+<div class="messages hidden" id="messages">
+<section class="card" id="letter">
+<h2>اول اشي انا اسف</h2>
+<p>ننوشتي بعرف انه كلمة اسف لحالها ما بتمحي الزعل ولا بترجع كل موقف صار كانه ما صار بس بدي ابدا باعتذار صادق عن كل مرة كنت سبب بزعلك وعن كل كلمة او تصرف مني وجعك او ضايقك</p>
+<p>اسف عن كل مرة قصرت فيها وعن الاوقات اللي ما فهمت فيها شعورك او ما انتبهت قديش الموقف كان مهم بالنسبة الك واسف كمان عن الاخطاء اللي يمكن ما انتبهت الها وقتها بس اثرت فيك</p>
+<p>مش رح ابرر غلطتي ولا احط اللوم عليك مسؤوليتي اني اراجع نفسي وافهم وين غلطت واحاول اصلح هالشي بتصرفاتي مش بالحكي وبس</p>
+</section>
+<section class="card">
+<h2>عن كل زعل صار بينا</h2>
+<div class="apology-list">
+<div>اسف عن كل مرة حسستك ان مشاعرك مش مهمة حتى لو ما كان هاد قصدي</div>
+<div>اسف عن كل مرة ما سمعتك فيها بالطريقة اللي كنت محتاجتيها</div>
+<div>اسف عن كل كلمة طلعت مني بوقت غلط وعن كل تصرف تمنيتي لو اني فكرت فيه قبل ما اعمله</div>
+<div>اسف عن كل مرة خليتك تزعلي بسببي وعن كل مرة كان المفروض اكون احن وافهم</div>
+<div>واسف عن اي وجع سببته الك حتى لو ما عرفت اوصفه او افهمه وقتها</div>
+</div>
+</section>
+<section class="card">
+<h2>وبين كل هالاعتذارات في حب</h2>
+<p>انت انسانة غالية علي ومشاعرك الها قيمة عندي بحب الاشياء الحلوة اللي بتجمعنا وبقدر وجودك واللحظات اللي بتخليني ابتسم لمجرد اني بتذكرها</p>
+<p>ما بدي استخدم حبي الك كعذر لاخطائي الحب الحقيقي لازم يبان بالاحترام والاهتمام والصبر وباني اتعلم من غلطتي وما اكررها</p>
+</section>
+<section class="card closing">
+<h2>في رسالة اخيرة الك</h2>
+<p>بتمنى تعرفي ان اعتذاري مش مجرد محاولة اخلي الزعل يروح بسرعة انا فعلا ندمان على كل مرة كنت فيها سبب لزعلك وبدي اكون احسن بالافعال قبل الوعود</p>
+<button class="btn" id="reveal" onclick="document.getElementById('last').classList.remove('hidden');this.textContent='من قلبي ❤';this.disabled=true">اضغطي هون</button>
+<div id="last" class="hidden"><p style="color:#f8dce8;margin-top:24px">سامحيني اذا قدرت وخدي وقتك ومشاعرك على راحتك ما بدي اضغط عليك بس كان مهم عندي تعرفي قديش انا مقدرك وقديش بتمنى ما اكون سبب بدمعتك او زعلك مرة ثانية</p><div class="signature">الك كل الحب والاعتذار ❤</div></div>
+</section>
+<div class="tiny">صنعت بكل صدق بدون صور لان الكلام هالمرة هو الاهم</div>
+</div>
+</main>
+<script>
+function openMessages(){const messages=document.getElementById('messages');messages.classList.remove('hidden');document.getElementById('openLetter').textContent='رسائلك الك ❤';setTimeout(()=>messages.scrollIntoView({behavior:'smooth',block:'start'}),80)}
+for(let i=0;i<13;i++){const s=document.createElement('span');s.className='spark';s.textContent=i%2?'♡':'✦';s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(-Math.random()*9)+'s';s.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(s)}
+</script>
+</body>
+</html>
